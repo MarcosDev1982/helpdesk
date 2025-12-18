@@ -1,0 +1,32 @@
+.container{
+    height: 100%;
+}
+.menu {
+  border-radius: 50%;
+}
+
+.menu.mat-elevation-28 {
+  /* só para garantir que não seja sobrescrito */
+}
+.sidenav{
+
+    width: 13rem;
+    color: white;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+
+}
+
+.sidenav a {
+    color: white;
+}
+.sidenav i {
+    margin-right: .6rem;
+}
+
+.menu {
+    
+    margin: 1rem 0 0 1rem;
+    color: white;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+ 
+}
