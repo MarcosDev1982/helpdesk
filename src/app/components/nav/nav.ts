@@ -5,6 +5,8 @@ import { MatListModule } from '@angular/material/list';
 import {MatIconModule} from '@angular/material/icon';
 import { MatButtonModule } from "@angular/material/button";
 import { RouterOutlet } from '@angular/router';
+import { Header } from '../header/header';
+
 
 
 
@@ -17,7 +19,9 @@ import { RouterOutlet } from '@angular/router';
     MatListModule, 
     MatIconModule,
     MatButtonModule,
-    RouterOutlet
+    RouterOutlet,
+    Header,
+  
   ],
   templateUrl: './nav.html',
   styleUrl: './nav.css',
